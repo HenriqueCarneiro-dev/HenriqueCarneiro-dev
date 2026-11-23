@@ -80,5 +80,5 @@ I'm passionate about accessible technology and interactive experiences
 
 **Tecnologias:** Python • Terminal • GCC • Makefile • Linux / WSL
 
-**Status:** 🚧​ Em andamento
+**Status:** ✅ Concluído
 
