@@ -82,6 +82,7 @@ I'm passionate about accessible technology and interactive experiences
 
 **Status:** ✅ Concluído
 
+<hr style="height: 4px; border: none; background-color: #30363d;" />
 
 <div align="center">
   <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY241em5mMjZxMmx6ZzR4c3F6MG5kNzVuM3kxeHNkaWF1bWhqcDZlMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Yq8pSMpdDsWiUIKu3F/giphy.gif" width="100%" />
