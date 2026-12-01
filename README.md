@@ -84,5 +84,5 @@ I'm passionate about accessible technology and interactive experiences
 
 
 <div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTRhbDU2bW15OHE5dHk3cHg1dndtMzFhYjY3YWdpaHkybG9qcDgzcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JziiO62XpYDl1e0Cdl/giphy.gif" width="100%" />
+  <img src="https://media1.tenor.com/m/edvIzibjzsYAAAAd/vettel-sebastian-vettel.gif" width="100%" />
 </div>
